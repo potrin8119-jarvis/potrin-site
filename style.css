@@ -216,3 +216,30 @@ footer { background: var(--surface); color: var(--muted); padding: 56px 0; font-
 @media (prefers-reduced-motion: no-preference) { .game-visual span { animation: bob 2.6s ease-in-out infinite; } }
 @keyframes bob { 50% { transform: translateY(-8px) rotate(-3deg); } }
 @media (max-width: 767px) { .game-in { grid-template-columns: 1fr; gap: 32px; } .game-visual { aspect-ratio: 16 / 9; } .game-copy .btn { width: 100%; } }
+
+/* 자주 묻는 질문 + 서비스 설명 페이지 (2026-12-28, build_geo.py 가 만든다) */
+.more { color: var(--navy); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.faq { background: var(--bg); }
+.faq-list { margin-top: 40px; border-top: 2px solid var(--ink); }
+.faq-list article { padding: 26px 0; border-bottom: 1px solid var(--line); }
+.faq-list h3 { font-size: 22px; line-height: 1.4; color: var(--navy); }
+.faq-list p { margin-top: 8px; color: var(--ink); font-size: 18px; max-width: 42em; }
+.doc-hero { background: var(--navy); color: #fffdf7; padding: 80px 0; }
+.doc-hero h1 { font-size: clamp(36px, 5vw, 56px); }
+.doc-hero .lead { max-width: 36em; }
+.doc-hero .btn { margin-top: 32px; }
+.doc-body { padding-top: 24px; padding-bottom: 72px; }
+.doc-body section { padding: 48px 0 0; }
+.doc-body h2 { font-size: clamp(26px, 3.2vw, 34px); }
+.doc-body ul, .doc-body ol { margin: 20px 0 0; padding-left: 1.3em; display: grid; gap: 10px; font-size: 18px; max-width: 44em; }
+.doc-body ul { list-style: disc; } .doc-body ol { list-style: decimal; }
+.doc-body .faq-list { margin-top: 24px; }
+.tbl { margin-top: 20px; }
+.tbl table { width: 100%; border-collapse: collapse; font-size: 17px; }
+.tbl th, .tbl td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.tbl thead th { border-bottom: 2px solid var(--ink); }
+.tbl tbody th { width: 30%; color: var(--navy); }
+.doc-more p { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.doc-more a { text-decoration: underline; text-underline-offset: 4px; font-weight: 700; }
+.upd { color: var(--muted); font-size: 14px; }
+@media (prefers-color-scheme: dark) { .more, .faq-list h3, .tbl tbody th { color: var(--punch); } }
