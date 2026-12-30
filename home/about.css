@@ -1,0 +1,22 @@
+/* 회사 소개. home.css 위에 얹는다 */
+.intro{background:var(--sky);color:#fff;padding-top:72px}
+.intro .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:center;padding-block:clamp(40px,5vw,72px)}
+.intro h1{font-size:clamp(44px,6.4vw,92px)}.intro p{margin:26px 0 34px;font-size:clamp(18px,1.5vw,21px);font-weight:500;max-width:27em}
+.intro img,.fair img{width:100%;object-fit:cover;border-radius:12px}.intro img{aspect-ratio:4/5;max-height:min(560px,68svh)}
+.intro :focus-visible,.talk :focus-visible{outline-color:var(--box)}
+.works{background:#fff}.works ul{list-style:none;padding:0;margin-top:clamp(32px,4vw,56px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px}
+.works li{border-radius:12px;padding:clamp(24px,2.6vw,38px);background:#DCEAF5;font-size:19px}.works li h3{font-size:clamp(24px,2.2vw,30px);margin-bottom:12px}
+.works li.big{grid-row:span 2;background:var(--box);display:flex;flex-direction:column;justify-content:space-between;gap:36px}.works .big p{font-size:clamp(28px,3.5vw,50px);font-weight:800;letter-spacing:-.04em;line-height:1.24}
+.works li:last-child{background:var(--blue);color:#fff}
+.rule .in{display:grid;gap:clamp(36px,5vw,64px)}.rule .l{display:grid;gap:clamp(32px,4vw,52px)}
+.rule h3{font-size:clamp(26px,3vw,42px);color:var(--blue);line-height:1.24}.rule .l p{margin-top:12px;font-size:19px;max-width:34em}
+.fair{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px}.fair img{height:clamp(200px,28vw,360px)}
+.info{background:#fff}.info dl{margin-top:clamp(32px,4vw,52px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px}
+.info dt{font-weight:600;color:var(--sky)}.info dd{margin:4px 0 0;font-size:clamp(20px,1.9vw,26px);font-weight:700;letter-spacing:-.02em;line-height:1.4}.info dl div:nth-child(4){grid-column:1/-1}
+.talk{background:var(--blue);color:#fff}.talk p{margin:20px 0 30px;font-size:19px;max-width:30em}
+.more-links{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:40px}.more-links a{color:inherit}
+.talk .upd{margin:20px 0 0;font-size:15px}
+.bar a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px;text-decoration-color:var(--sky)}
+@media(max-width:760px){.intro{padding-top:64px}.intro .in,.works ul,.info dl{grid-template-columns:minmax(0,1fr)}.intro img{aspect-ratio:4/3}.works li.big{grid-row:auto}.info dl{gap:24px}.info dl div:nth-child(4){grid-column:auto}}
+.works .big p{text-wrap:balance}
+@media(min-width:761px){.info dl div:nth-child(4){order:1}}
