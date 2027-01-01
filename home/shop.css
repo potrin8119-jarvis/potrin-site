@@ -1,0 +1,31 @@
+/* 스마트스토어 운영대행. home.css·about.css 위에 얹는다 */
+.rest h2{font-size:clamp(34px,4.6vw,64px)}
+.shop{height:760vh;position:relative}
+.sview{position:sticky;top:0;height:100svh;min-height:600px;overflow:hidden;background:var(--sky);color:#fff}
+.sview canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#ssay>div{position:absolute;z-index:3;left:clamp(18px,4vw,56px);top:clamp(112px,20vh,190px);width:min(520px,38vw);opacity:0;visibility:hidden;translate:0 26px;transition:opacity .25s,translate .5s cubic-bezier(.16,1,.3,1),visibility .25s}
+#ssay>div.on{opacity:1;visibility:visible;translate:0 0;transition-delay:.18s}
+#ssay h1{font-size:clamp(42px,5.2vw,78px)}#ssay h2{font-size:clamp(40px,4.8vw,72px)}
+#ssay p{margin:22px 0 28px;font-size:clamp(18px,1.5vw,21px);font-weight:500;max-width:22em}
+#ssay .job p{font-size:clamp(20px,1.7vw,25px);line-height:1.5;text-wrap:balance;max-width:29vw}
+.sview.lite{color:var(--ink)}
+#jobs{position:absolute;z-index:4;inset:auto 0 0;padding:0 clamp(18px,4vw,56px) 16px;background:var(--paper);display:flex;gap:8px;transition:opacity .3s,visibility .3s;color:var(--ink)}
+#jobs button{flex:1 1 0;border:0;border-top:4px solid #10183f33;background:none;text-align:left;padding:10px 6px 0 0;min-height:48px;font-weight:600;font-size:17px;white-space:nowrap;cursor:pointer;transition:border-color .3s}
+#jobs button.did{border-color:var(--sky)}#jobs button[aria-current]{border-color:var(--blue);font-weight:800}
+.sview:not(.lite) #jobs{opacity:0;visibility:hidden}
+html:not(.gl) .shop{height:auto}html:not(.gl) .sview{position:static;height:auto;overflow:visible;padding:110px clamp(18px,4vw,56px) 60px}
+html:not(.gl) :is(.sview canvas,#jobs){display:none}html:not(.gl) #ssay>div{position:static;width:auto;opacity:1;visibility:visible;translate:0 0;margin-bottom:36px}
+.fit{background:#fff}.fit ul{list-style:none;padding:0;margin-top:clamp(32px,4vw,56px);display:grid;gap:clamp(20px,2.4vw,34px)}
+.fit li{font-size:clamp(23px,2.7vw,38px);font-weight:700;letter-spacing:-.03em;line-height:1.35;color:var(--blue);max-width:25em;text-wrap:balance}
+.nots{background:var(--box)}.nots .l{margin-top:clamp(32px,4vw,56px);display:grid;gap:clamp(18px,2.2vw,30px)}
+.nots p{font-size:clamp(26px,3.5vw,50px);font-weight:800;letter-spacing:-.04em;line-height:1.24;max-width:20em;text-wrap:balance}
+.start ol{list-style:none;padding:0;margin-top:clamp(36px,4vw,60px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:end}
+.start li{border-radius:12px;padding:clamp(22px,2.2vw,32px);background:#DCEAF5;font-size:clamp(19px,1.6vw,22px);font-weight:700;letter-spacing:-.02em;line-height:1.45;min-height:calc(190px + var(--i)*52px)}
+.start li:last-child{background:var(--blue);color:#fff}
+@media(max-width:1000px){.start ol{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.start li{min-height:150px}}
+@media(max-width:760px){
+ #ssay>div{top:82px;right:18px;width:auto}#ssay h1{font-size:36px}#ssay h2{font-size:36px}#ssay p{margin:10px 0 14px;font-size:16px;line-height:1.5;max-width:none}#ssay .job p{font-size:18px;max-width:none}
+ #jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 8px;padding-bottom:10px}#jobs button{font-size:15px;padding-top:7px;min-height:44px;border-top-width:3px}
+ .start ol{grid-template-columns:minmax(0,1fr);gap:10px}.start li{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
